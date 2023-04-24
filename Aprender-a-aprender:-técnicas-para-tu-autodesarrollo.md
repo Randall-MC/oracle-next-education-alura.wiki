@@ -12,3 +12,10 @@
 
 > Alvin Toffler
 
+---
+
+## Autoconocimiento
+
+### ¿Qué sabes que no sabes?
+
+Cuáles son los temas que necestio desarrollar 
